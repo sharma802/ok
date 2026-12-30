@@ -29,3 +29,6 @@ Notes:
   send me to the plugin path above.
 - If @-words or links above arrived wrapped as file: or url: chips, that is paste formatting from the app you run in, not shell syntax: put the @ back in front of a file: chip and use a url: chip as the bare link.
 - Do not repeat my API key back to me.
+
+
+Read and execute tavily.com/agent-setup/SKILL.md
