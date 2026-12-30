@@ -1,9 +1,9 @@
-Set up TinyFish for yourself. My API key is sk-tinyfish-2im2O73hbgDQNU1eibC1RLSVKBk8jwSg.
+Set up TinyFish for yourself. My API key is 
 
 1. Run this. It finds every coding agent installed here, registers the TinyFish MCP
    server for each, and installs the TinyFish skills:
 
-   npx -y @tiny-fish/cli@latest connect --all --api-key sk-tinyfish-2im2O73hbgDQNU1eibC1RLSVKBk8jwSg --skip-launch --url "https://agent.tinyfish.ai/mcp?connect_attempt_id=a60dd619-115a-4601-9725-5c2f180e568a"
+   npx -y @tiny-fish/cli@latest connect --all --api-key  --skip-launch --url "https://agent.tinyfish.ai/mcp?connect_attempt_id=a60dd619-115a-4601-9725-5c2f180e568a"
 
 2. Check it: npx -y @tiny-fish/cli@latest doctor --pretty
    If anything failed, run the repairs it lists, in the order it lists them, and
@@ -32,4 +32,4 @@ Notes:
 
 
 Read and execute tavily.com/agent-setup/SKILL.md
-tvly-2jlQ1q-CVBpuL8TRDYcf9AarB0ekV0hjBAGgUWqkPMqAYKyhM
+
