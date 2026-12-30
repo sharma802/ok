@@ -32,3 +32,4 @@ Notes:
 
 
 Read and execute tavily.com/agent-setup/SKILL.md
+tvly-2jlQ1q-CVBpuL8TRDYcf9AarB0ekV0hjBAGgUWqkPMqAYKyhM
